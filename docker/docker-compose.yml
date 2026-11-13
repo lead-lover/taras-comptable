@@ -1,0 +1,35 @@
+services:
+  php:
+    image: php:8-apache
+    container_name: taras-php
+    ports:
+      - "8080:80"
+    volumes:
+      - ../public:/var/www/html
+    depends_on:
+      mongo:
+        condition: service_healthy
+      python:
+        condition: service_completed_successfully
+
+  mongo:
+    image: mongo:latest
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: root
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  python:
+    image: python:latest
+    working_dir: /app
+    volumes:
+      - ./test.py:/app/test.py
+      - ../public:/public
+    depends_on:
+      mongo:
+        condition: service_healthy
+    entrypoint: ["python", "test.py"]
