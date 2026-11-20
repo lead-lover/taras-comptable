@@ -1,6 +1,6 @@
 services:
   php:
-    image: php:8-apache
+    build: .
     container_name: taras-php
     ports:
       - "8080:80"
@@ -27,9 +27,9 @@ services:
     image: python:latest
     working_dir: /app
     volumes:
-      - ./test.py:/app/test.py
+      - ./${PYTHON_FILE}:/app/${PYTHON_FILE}
       - ../public:/public
     depends_on:
       mongo:
         condition: service_healthy
-    entrypoint: ["python", "test.py"]
+    entrypoint: ["python", "${PYTHON_FILE}"]
