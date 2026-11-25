@@ -5,8 +5,10 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - ../public:/var/www/html
-      - ../src:/var/www/src
+      - ..:/var/www/html
+    environment:
+      MONGO_URI: mongodb://root:root@mongo:27017
+    command: sh -c "composer install && apache2-foreground"
     depends_on:
       mongo:
         condition: service_healthy
@@ -15,6 +17,8 @@ services:
 
   mongo:
     image: mongo:latest
+    ports:
+      - "27017:27017"
     environment:
       MONGO_INITDB_ROOT_USERNAME: root
       MONGO_INITDB_ROOT_PASSWORD: root
