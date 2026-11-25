@@ -1,4 +1,4 @@
 .idea/
 vendor/
-symfony/
-psr/
+composer.phar
+composer.lock
