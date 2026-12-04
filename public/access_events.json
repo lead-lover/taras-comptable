@@ -1,0 +1,5602 @@
+[
+  {
+    "_id": "68d576b8a6ce6d7a44e2a94b",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-21 09:09:43",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8237
+    }
+  },
+  {
+    "_id": "90494583ec86a890d7b00bdc",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-21 09:30:59",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d6cd315508a8ac7f862138ad",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-21 09:52:59",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6f2e92b9d13032dbe13a14ca",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-21 11:11:39",
+    "is_valid_entry": true,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "39b02e2ad96e684f3db0174e",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-21 11:37:40",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "ba35844e59e1ac095970a859",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-21 11:41:19",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6f75ee8aaee14f87fcffe9e3",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-21 11:41:31",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5631
+    }
+  },
+  {
+    "_id": "e8ca7483dc0e337585d0691c",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-21 11:43:21",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6b0ae0e39d896047dd39d793",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-21 11:54:26",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "76b874d349599bed9d1911a5",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-21 12:03:02",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.7235
+    }
+  },
+  {
+    "_id": "c8ebe27a23a4e70e9dbc15c0",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-21 12:46:02",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8051
+    }
+  },
+  {
+    "_id": "9e0b7b01753659efd873dad9",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-21 14:24:53",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "24c778a59b4e164b5716dc2e",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-21 14:48:46",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "98d00c2c17d30f328de1596c",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-21 16:00:46",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "f7980131a885a7b410372a5c",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-21 16:03:14",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "4a94ae9fcc351e4f703e957f",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-21 16:26:53",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.7308
+    }
+  },
+  {
+    "_id": "836b15c7e7c225da73069588",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-21 16:57:50",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "f3bc9a7107f4fee52c82989f",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-21 17:13:55",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8325bd9ebf98e734e2ed8686",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-21 18:58:21",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5691
+    }
+  },
+  {
+    "_id": "2e6d7a041d57e73431bf5cf6",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-21 18:59:29",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "1bb43332d8e7012f39681c81",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-21 19:07:35",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "0c6f3051bc78842387c5f526",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-21 19:39:06",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "cd5ae324fe7c80e9a1791e93",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-22 09:21:19",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "99db13028dab66d33f87dfc2",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 09:29:17",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.6239
+    }
+  },
+  {
+    "_id": "27d415b60d77c5a0e222b6a6",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 09:54:21",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "5f3c44dc5ef787b8f2e6195f",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 10:23:58",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b7360c4fdcc5d97550fe8199",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 10:28:16",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "962c04dd25d07461059c1574",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 11:01:09",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "a55f65b7e709fba6329fc417",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 11:20:40",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5375
+    }
+  },
+  {
+    "_id": "c7bf4fbcd43cdd6de0c1ff1e",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 11:20:56",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d0f81063889fe107443b1d0f",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-22 12:59:39",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5501
+    }
+  },
+  {
+    "_id": "90bde9001529e6f52ad11fe8",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-22 13:00:52",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fb756923f910abb3f1053252",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-22 14:15:40",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.6395
+    }
+  },
+  {
+    "_id": "6336c81561af663ced2e1bcd",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 14:41:30",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "4cec495b226716e33a5b6ac5",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-22 14:50:28",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8424
+    }
+  },
+  {
+    "_id": "9879cf35f47199869d264599",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-22 14:56:29",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "da385db590eeb067216e9fe5",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-22 15:15:27",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "113634a520509c6208e895d7",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-22 15:40:07",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "0e58877025660316f39ef1be",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 16:08:37",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "1ce362f8c3f725feb99b2b5a",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-22 16:37:55",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "f780ef2f664d5922a590fd3c",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 16:50:10",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c9df301e8ef00de1fb4f1972",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 16:59:11",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c1bcbe59d296a12d8ac35ac4",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-22 17:02:05",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "0be7728e6a1aba9dc1d48a10",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-22 17:12:04",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "36d55494f37fd50d2e25b5ee",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-22 17:51:08",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "0a58f43c5bda0655f06dca24",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 17:52:38",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "683c510ed2efa93be9d6bb7e",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 18:24:09",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "7f5db163b12b66807f072cb9",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-22 18:27:11",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.6933
+    }
+  },
+  {
+    "_id": "abdd1a8fa4b05c89f10bce9c",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-22 18:32:51",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "189099c9f2be029f15149755",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-22 18:47:36",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8116e3fc62e7c1a612d2fa06",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-22 19:00:35",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "19f738cb6016c7438bc83a02",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-22 19:31:23",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.7465
+    }
+  },
+  {
+    "_id": "a0d572c8a837fe68bba205ca",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-22 19:35:35",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "0182978288eae7d41e494952",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-22 19:39:38",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "9432d79794f6c67ad0095507",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-22 19:44:28",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.9248
+    }
+  },
+  {
+    "_id": "2099e71f4b657bccb0416f19",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-23 09:01:57",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8ee25e54bfcb33888ef4d74b",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-23 10:55:14",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6a241f463af7fa21a93e7b5b",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-23 11:03:47",
+    "is_valid_entry": true,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "500d92a7ad409244cd3566ef",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-23 11:06:35",
+    "is_valid_entry": true,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "e5267a2bec50ace480a52e65",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-23 11:08:14",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "65fdaadb0c36ad4e915d9a63",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-23 11:58:24",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.65
+    }
+  },
+  {
+    "_id": "8186722ba355ad05c6a28e4e",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-23 12:22:39",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "7a9a8ef5c11bd1c4ffe3f366",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-23 12:43:22",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.981
+    }
+  },
+  {
+    "_id": "41241bb4655ce5080592bfa5",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-23 12:58:00",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "2976aab22a26f7704ddb1b36",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-23 13:06:16",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "331d58bbbcb3636d7fbe6bb3",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-23 13:24:23",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "ccd015c1ad5900dd1bff3142",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-23 13:26:25",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "409ca8f23948fe22022aadda",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-23 14:00:47",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8237
+    }
+  },
+  {
+    "_id": "fd98fe336498abe92999bbef",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-23 14:26:50",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6001f54d01d77831850f1cdc",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-23 14:45:02",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "3f8e2d0d52619dec3979d5f5",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-23 14:49:27",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "3fead90a21f8072dddb7570e",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-23 14:51:48",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.9335
+    }
+  },
+  {
+    "_id": "4e003d5515cadfaff26d3dd3",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-23 15:15:34",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "e1e89e7e22498f666e51484d",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-23 15:39:31",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "3f05557c502ed818013ca998",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-23 16:56:21",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "e7147668cf1d7d3a9feefdff",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-23 16:58:03",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d02a6cbb89b4094ae048f1de",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-23 17:03:37",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.9015
+    }
+  },
+  {
+    "_id": "af475b49c775e395d49405f0",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-23 17:42:41",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "781d5b6c496940325808d790",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-23 17:57:19",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "20c0f2757885187d18fc83b7",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-23 19:10:36",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.9382
+    }
+  },
+  {
+    "_id": "be5e215ec47cc30b865a7766",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-23 19:17:08",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "090aaa93bc9a79986365fc2a",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-23 19:24:49",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "a8cfe5899dc89e1a540e7d01",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-23 19:38:04",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "f0533851dce0e2bbc7edea02",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-23 19:41:04",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6aa56e6d92779574c4576cc3",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-24 09:33:04",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "34a0dcd41a9af29ed5ee2587",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-24 10:18:46",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6aa42c9f921704753d959e3f",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-24 10:33:30",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "a91883fc6772fe9f999bc859",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-24 11:32:50",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.9027
+    }
+  },
+  {
+    "_id": "61fa01ba231ae7c74c9bff5c",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-24 11:36:02",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8bb4995ad976b2bacc27f386",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-24 11:37:22",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "ccc62fed7a6e43d0d9c59cd9",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-24 12:02:10",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.6359
+    }
+  },
+  {
+    "_id": "0227b8d5b0701a5350ce857f",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-24 12:50:11",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "5b6d6b7c54b2a582f3981e9e",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-24 13:16:10",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "ecf26429b8d77d2f8dda4ff2",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-24 14:07:29",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "34fadee106969d4818d42238",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-24 14:18:44",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8125
+    }
+  },
+  {
+    "_id": "f57a431e3e6b74fd9f027cbf",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-24 14:50:32",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c5580bb281f7f3fb19e45c6a",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-24 15:07:50",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "1679742fff4c96d671f2ce8f",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-24 15:19:28",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.726
+    }
+  },
+  {
+    "_id": "d479cc36716ca1f2dec00f3a",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-24 15:41:40",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "ae007b7e2f8c83e56e8d9644",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-24 15:55:08",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "9ca4364d5d9ad9f1908e3a95",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-24 16:14:07",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "3514589084c86c4623595fa4",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-24 17:42:30",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.8679
+    }
+  },
+  {
+    "_id": "1d2c272175220646327375bf",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-24 17:54:38",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "08252b391947ea42310dc9d1",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-24 17:55:06",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d436a7a8b3ecb951ab8cbf97",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-24 18:34:57",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b5caa993aacad101f1530f68",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-24 18:43:09",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "43d75413a939ebd1e516b0d4",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-24 18:54:19",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "33261887905881dfee9bf3e1",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-24 19:00:51",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "396c357bdd6640718fd7b1a1",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-24 19:13:03",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "5176a9d19a3624d62e9ce8ff",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-24 19:17:43",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8854
+    }
+  },
+  {
+    "_id": "797ebe8798cf118806d25913",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-24 19:31:50",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c643530068a51c68632dbb5e",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-24 19:53:03",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b297a782bcf474aace63cb1a",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-25 09:30:48",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c5709e30417b6634a3ec152c",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-25 09:52:23",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "3873e57f0ba078e84ef492c1",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-25 09:59:50",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "1db14bfc6f3a5115ecb4678c",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-25 10:00:06",
+    "is_valid_entry": false,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fba6abf7cdbcc65377a7e8b7",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-25 10:34:10",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "4d59616b7779857f37dc8c78",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-25 10:51:45",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.9258
+    }
+  },
+  {
+    "_id": "c606ddc4c2dd901d359a1533",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-25 11:53:03",
+    "is_valid_entry": true,
+    "client_id": "146d3f31fc377a4c4a15544d",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "089a9f4f31dae8174937b90f",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-25 12:05:07",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "564cfbd2bc92fd81039b058c",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-25 12:30:59",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "65281970ab6ef8dd5a669316",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-25 12:38:47",
+    "is_valid_entry": false,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "13f3cade7a10013f36a2c52b",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-25 13:07:03",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "ddecc40bafe3af13891778e8",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-25 13:17:23",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.9092
+    }
+  },
+  {
+    "_id": "4c9d690713b22cecedcabf94",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-25 13:22:39",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "67f1698cf5948a545f804eeb",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-25 13:25:38",
+    "is_valid_entry": true,
+    "client_id": "146d3f31fc377a4c4a15544d",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c4767556f97be2dd8f9b72ae",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-25 13:52:07",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "7cffae922c4356677b874b4a",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-25 14:28:06",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "cab24f241744ee3fd36ec1bd",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-25 14:32:42",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "40f7924b7bd7b4bf8e0eabb7",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-25 15:16:07",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6b11b7cb6372542482c56b21",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-25 15:59:06",
+    "is_valid_entry": true,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "deaf528d2e70983801902620",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-25 16:17:45",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fd9e8e2072f6095812ef6101",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-25 16:17:47",
+    "is_valid_entry": true,
+    "client_id": "146d3f31fc377a4c4a15544d",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "3772aa9715f39d39f27f3ad7",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-25 17:34:54",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.864
+    }
+  },
+  {
+    "_id": "c5a11f5cad05b9125ab28d4a",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-25 17:48:51",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "76c3e6423e19fc1d9f6a6a65",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-25 17:58:52",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fa698cd2fe2390f3e7bbaefc",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-25 18:29:11",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d6312a801c612ec210142131",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-25 18:45:30",
+    "is_valid_entry": true,
+    "client_id": "146d3f31fc377a4c4a15544d",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "2d761ffa7233d5af98133da1",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-25 19:02:12",
+    "is_valid_entry": true,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8e6e5003214f3f12cfd01cbd",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-25 19:13:24",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8442906f2e16f0b6ec257a75",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-25 19:15:36",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "37ec07a64b27b0795c5d3f1b",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-26 09:09:36",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d2da43ec0eecc013b55beaaa",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-26 09:44:24",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "0ddb545b61eaaa65a1d770ea",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-26 09:44:58",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "54ce26bec8cce2c2a518a418",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-26 09:46:28",
+    "is_valid_entry": true,
+    "client_id": "146d3f31fc377a4c4a15544d",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6de8370ace9e9ebd55c34853",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-26 10:09:45",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "7fc158582fa0d842bc55300b",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-26 11:08:37",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8989c5abfe2b34d82db0728d",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-26 11:19:05",
+    "is_valid_entry": true,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "eb053fc41b656dab2de46e91",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-26 11:42:38",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "205c8491a06109db7172f636",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-26 12:06:20",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "578cd875d231f372bfb0942c",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-26 12:14:57",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "89e03e22d3f4a49b33baba88",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-26 13:56:40",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b8e19f568787ea2104482a22",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-26 14:13:08",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d284f54efebec0db9a3a6103",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-26 14:20:52",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.8635
+    }
+  },
+  {
+    "_id": "1b4149998198d1f56839f98f",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-26 14:21:24",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.7875
+    }
+  },
+  {
+    "_id": "f0cf9d73e8121ef079c9c839",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-26 14:27:53",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fcedf994d631c383303014d0",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-26 14:37:34",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.7818
+    }
+  },
+  {
+    "_id": "b076a7dcfd0ce433ca5e151b",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-26 15:17:46",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "cf03f0c80effd5bd47eb340d",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-26 15:30:24",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "48677b30b95677318a4cfe1f",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-26 15:49:33",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.9725
+    }
+  },
+  {
+    "_id": "b8168aebac6a7c8576876c62",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-26 15:54:16",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8781
+    }
+  },
+  {
+    "_id": "9d713084171dabf9daf481a7",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-26 15:59:57",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "19e9e3a418dcceb684fcfcb0",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-26 16:00:53",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.539
+    }
+  },
+  {
+    "_id": "e8410a39f9012b9c6057153a",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-26 16:23:17",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "741423b50e3e25f2cf0671c7",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-26 16:33:45",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "adb610f4c65de86ef00f63ef",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-26 16:39:29",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.7696
+    }
+  },
+  {
+    "_id": "4b7e6b3c87d292a698eeac2b",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-26 16:49:53",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "cdd8af09451b6267b8875caf",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-26 16:52:05",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.843
+    }
+  },
+  {
+    "_id": "ae2ae3413f59e4f2c3093b6e",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-26 17:07:58",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.901
+    }
+  },
+  {
+    "_id": "db4bb8eb537d0bd18d536c75",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-26 17:20:25",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8f1c3fa070000009b4e570ba",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-26 17:55:18",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c5c5ae8abe15ad1290ce77e9",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-26 18:17:56",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "f3f8dea47f14eafa29f0ef7c",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-26 18:24:56",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "5aea635257632e1e008ffab9",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-26 18:30:08",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "bfb8abb9a18c549274e0079a",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-26 18:43:02",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "f3102525f5179e725f857b21",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-26 19:06:17",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "13087974ec95b3ac0beb7c34",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-26 19:15:30",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "46707cd64ceda16469df14e9",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-26 19:46:15",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "a854027e56673e4981338bdc",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-26 19:55:16",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "3cf88d20fbad793f87a1ec02",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-27 10:05:25",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.8636
+    }
+  },
+  {
+    "_id": "d5030b43e3c7ca9aedabddab",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-27 10:06:18",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b36ab3ed69be173a850ef0ad",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-27 10:32:44",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "75f1c654ae7cfd1475771730",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-27 11:06:59",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "51b1943c1b2ededb8fc85fc0",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-27 11:13:49",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5654
+    }
+  },
+  {
+    "_id": "8c1ab2c71fa3ed1f61584f88",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-27 11:47:15",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "839e7623c1d841d32a74b90c",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-27 11:53:54",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "01b062c19aad9234e31db345",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-27 12:00:53",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.6725
+    }
+  },
+  {
+    "_id": "9565257ba267d32fddcbf4bc",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-27 12:32:29",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "682b163a286ed390edd97a1a",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-27 12:37:51",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "4c36a70c3f5e3b8cc0582da5",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-27 13:47:03",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5512
+    }
+  },
+  {
+    "_id": "53853918bc4015fad4f76322",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-27 13:57:02",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.963
+    }
+  },
+  {
+    "_id": "f2771f63ada584175e2ad32d",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-27 14:07:46",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8e0ec0332c591da8fff96acf",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-27 14:15:29",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "41822509e79f9f3d19ee2c3b",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-27 14:23:20",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fef7d9ea7f8e548328caaa1d",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-27 14:37:00",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.8606
+    }
+  },
+  {
+    "_id": "2a147a961b0c62eb27c8fc6c",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-27 14:43:00",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "0d5ba7cd400035f0df7d0dd7",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-27 15:45:27",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "9342a09fb00ac64c949cd8d4",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-27 15:48:38",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "5fdcabbf6b9cd71cf6ba745b",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-27 15:52:19",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c8a738ab0df83e12a56b61e0",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-27 16:01:29",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fb6bf1dcaa7f7e0685695f97",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-27 16:05:01",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "0c53644b0053f649b86d066b",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-27 16:38:22",
+    "is_valid_entry": true,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "1eb74b5653ffd3a24a193501",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-27 16:50:23",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "410bfc29be9cafcfed17f6e9",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-27 17:08:47",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "12fe28bf81e0d4895a18e2a3",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-27 17:13:36",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "efb3b939b1d818874739cc7b",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-27 17:53:04",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "cc9cf41c869699010ddca788",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-27 18:50:39",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c5d95f51f387e1bd2d5972c6",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-27 19:15:44",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "e94628206a80cac21a8cf13c",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-27 19:21:26",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d7d805949d9887bca0180791",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-27 19:25:30",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.7984
+    }
+  },
+  {
+    "_id": "9ee4105d5f06bc767b777e71",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-27 19:27:31",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.7707
+    }
+  },
+  {
+    "_id": "0d53551ab4f02f6faf3f9d9a",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-28 09:05:46",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.9004
+    }
+  },
+  {
+    "_id": "5aaab32fce6322b6ab05347f",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-28 09:46:12",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "5c5f48d40df407b82751ab86",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-28 10:35:42",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "451d38fe8532fc74a9987bdf",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-28 10:54:35",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "4499d0a61500717012d15585",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-28 11:48:30",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.6477
+    }
+  },
+  {
+    "_id": "4352acea3878becf60dc12eb",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-28 13:21:39",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b359390eb0309aaf85ea16e0",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-28 13:31:30",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.8349
+    }
+  },
+  {
+    "_id": "9929afeb48842a14157511ad",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-28 13:41:35",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "4ed0730d711dc1dd16ed0330",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-28 13:43:46",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.7408
+    }
+  },
+  {
+    "_id": "891f4683de12dbf1493d6196",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-28 13:48:30",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.7813
+    }
+  },
+  {
+    "_id": "e9a5336858129eb27c13f47a",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-28 13:55:23",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.6796
+    }
+  },
+  {
+    "_id": "0d700ea43b9b2d45a35055e4",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-28 15:00:46",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "392c04da5af3da5a38e59b27",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-28 15:01:53",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.9498
+    }
+  },
+  {
+    "_id": "80499bbf76f6a77822460ac9",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-28 15:37:26",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.7948
+    }
+  },
+  {
+    "_id": "081c79d4c27437eba65f7b8a",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-28 15:54:15",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "481186e9162534ca9b47e639",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-28 16:11:34",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "cca1b45c1fdd980a45f18619",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-28 16:16:55",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5239
+    }
+  },
+  {
+    "_id": "8044beb2b66edbf4a0ea0251",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-28 16:19:23",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d8485a54531c8812ff31950a",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-28 16:50:19",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.9512
+    }
+  },
+  {
+    "_id": "7cf59d5feb9f33cb7bab1baa",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-28 17:01:20",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c4a531cdf97f49941f38df55",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-28 17:03:49",
+    "is_valid_entry": true,
+    "client_id": "146d3f31fc377a4c4a15544d",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8d244e3ec4dabddbe0b15aba",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-28 17:13:13",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5572
+    }
+  },
+  {
+    "_id": "44caa5a2a1e518a293d228d4",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-28 17:13:41",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8381
+    }
+  },
+  {
+    "_id": "6dedcba5a22c3d4f6f07b60f",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-28 17:41:26",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.8899
+    }
+  },
+  {
+    "_id": "c948384b1174035785467426",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-28 18:53:11",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fd247c11bf6b8cdf74797b61",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-28 18:59:54",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "4b8c031fa5b409833eebc04a",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-28 19:01:29",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "27c6cbb1cedd069df96c9a0a",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-28 19:40:32",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "58af393c8aa2b4c93ba5bd76",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 09:01:35",
+    "is_valid_entry": true,
+    "client_id": "146d3f31fc377a4c4a15544d",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "5c3d0d5f5c6801d642803aa0",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 09:21:39",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8177b66137fe032c02571851",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-29 10:06:01",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "702ba49f18fdd2b979e5c9aa",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 10:13:22",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "4359ff43106793b61690636b",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-29 10:27:25",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.7358
+    }
+  },
+  {
+    "_id": "d2dc42c832b8d8aa21768dd7",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-29 10:31:47",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d847dc53c605e58a48454343",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-29 10:34:21",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5345
+    }
+  },
+  {
+    "_id": "044251dbd0d4ea6779928faa",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 10:59:43",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "7f9ad277db496e6d1688782f",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 11:09:39",
+    "is_valid_entry": true,
+    "client_id": "146d3f31fc377a4c4a15544d",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "50018b7b6d4067f450032b35",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-29 11:46:43",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "7fe670f30e3141ec5c311464",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 11:51:49",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6b7a2460604e46cb3712f2d1",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-29 11:51:55",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "56ea57b3beed10b64f6e274b",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-29 12:03:38",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "57bd56c92240063bfed747be",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-29 12:25:48",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "460a61253f8c93d4c32afc4a",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 14:21:18",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "767d3b277ade4367e0bd202c",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 14:33:39",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5672
+    }
+  },
+  {
+    "_id": "57f7d71f2978cc731440adec",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 14:46:06",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "18c01e2bf99f070420f0156a",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 15:10:22",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8116
+    }
+  },
+  {
+    "_id": "a5aecf37a9d1a28e236dd176",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-29 15:30:30",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.9451
+    }
+  },
+  {
+    "_id": "78aa16ea44f7f01a3cb526d7",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-29 15:39:41",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "78dbcde38a284792ffaca645",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-29 16:08:42",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.7758
+    }
+  },
+  {
+    "_id": "96ee50e51f873b46c0a0473a",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-29 16:49:00",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.5433
+    }
+  },
+  {
+    "_id": "545cd88ddcb9075ecdd7f460",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-29 16:50:20",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.6661
+    }
+  },
+  {
+    "_id": "2aa93b436d15f16fb7b8c1a5",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 17:08:23",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "48dc1e26c7c2564afab8328f",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-29 18:17:32",
+    "is_valid_entry": false,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "50d3ba03ccd7608f3adcb38c",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 18:24:09",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d825301039112943d10bf4dc",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-29 19:11:50",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "7b6c7129cd638ba8f03c664b",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-29 19:43:23",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8488
+    }
+  },
+  {
+    "_id": "de95d6953579c1437ab99428",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-30 09:16:44",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "3dab161452150ed87ddca413",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-30 09:54:59",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.9347
+    }
+  },
+  {
+    "_id": "23d7263dd391d017dbd4a86d",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-30 10:23:31",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "9beab52998017a2fa5b83693",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-30 10:58:04",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "2eb23ca31186da93da7dcc53",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-30 11:00:32",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b5a1b9496788420992ca525a",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-30 11:05:48",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b8beff3dcb9faf6def3a6f27",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-30 11:13:07",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "225aed6cf0458043e3a68a70",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-30 12:30:36",
+    "is_valid_entry": false,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "adaa44ca8ed6ad5e18318aa3",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-30 13:35:14",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.8237
+    }
+  },
+  {
+    "_id": "889d4b76775c30b561730c48",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-30 13:45:41",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.776
+    }
+  },
+  {
+    "_id": "cb2cc805d1403430567e642e",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-30 14:06:12",
+    "is_valid_entry": true,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d2e76deb10b6a6622ac1d5ca",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-30 14:17:39",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "19dd3e8c960530356545c030",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-30 14:52:22",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.6868
+    }
+  },
+  {
+    "_id": "b90ed44b951c25d54d4c5280",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-30 15:32:43",
+    "is_valid_entry": true,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "5c418a83eb04159c0cf173f9",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-30 15:42:20",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "9330ba8312087e208ede9b46",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-30 16:25:14",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "3eb051817ba245884d560a3d",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-30 17:15:23",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.7728
+    }
+  },
+  {
+    "_id": "2339ba1925637cc3ca97ebf5",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-11-30 17:36:02",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8cb1457eeffad15bbea6450f",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-30 17:45:37",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5793
+    }
+  },
+  {
+    "_id": "46a56fe86f46f1b12ace1aa9",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-30 17:48:54",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "65f30779f6ee5cdb2d79a2d1",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-11-30 17:56:18",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "578799d93799a3767e5b3ac9",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-30 18:04:22",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "def3306af99863f27799fddb",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-11-30 18:59:09",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "ea74bb18de3b496f6c4596f6",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-11-30 19:55:48",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "ba27bc64396d1ffb3a799efa",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-01 09:23:56",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.9591
+    }
+  },
+  {
+    "_id": "df495037b40a9181ac09bdb7",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-01 09:48:19",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "9c60c81b41191aa71b61d453",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-01 11:11:53",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b1a8b71f491b90e99ca3fbb3",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-01 11:13:57",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.852
+    }
+  },
+  {
+    "_id": "eafb3e9054ec84ce002ccb25",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-01 11:22:31",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fde91c42002c4c2274de5f70",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-01 11:24:05",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "04dd7054144823f7e7e646c7",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-01 11:43:18",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.7346
+    }
+  },
+  {
+    "_id": "b60a3dcca7f7745142da8609",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-01 11:43:45",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "f0c0804b406bf02da97a4f4e",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-01 12:02:18",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "2c3d17e26d39da75aee70ab2",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-01 12:24:25",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.6975
+    }
+  },
+  {
+    "_id": "d0c59550f69a053958f42098",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-01 12:32:28",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "2253e70687ad8b268eaa5841",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-01 13:38:31",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.7812
+    }
+  },
+  {
+    "_id": "770e09db7092d40143675d58",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-01 13:53:20",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b4698db30123a348638abdf6",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-01 14:04:01",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "095ffa8140d92bce7930ba20",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-01 14:12:30",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "a995ecc36f5b09a60ff1c51f",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-01 14:18:35",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fc0145e14ce2afa201ae7eb1",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-01 14:43:57",
+    "is_valid_entry": true,
+    "client_id": "89463e85759cde66bacfb3d0",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d4dd1b56435391b2c72850c1",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-01 15:30:56",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d6f89f7ac2fa1da878308631",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-01 15:44:54",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "32399ffb27046f254b91b8cb",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-01 15:54:53",
+    "is_valid_entry": true,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "7c0f549d02740f73f3abea0d",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-01 15:59:22",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "69b7c0fa26c432f66b352f85",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-01 16:28:14",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8c57a27701d909b4cbf8f29e",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-01 16:29:43",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "cbb18c791036708dd9a09007",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-01 16:49:17",
+    "is_valid_entry": true,
+    "client_id": "146d3f31fc377a4c4a15544d",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c0ba22a47213e7ccf89617fa",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-01 16:51:47",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "2c2cd22ba56895c6812a1f9b",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-01 16:58:08",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "0d7bec04e6e59b32ac5f12ef",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-01 18:23:21",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.7858
+    }
+  },
+  {
+    "_id": "bfa016c2c09cb50648f1096d",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-01 18:43:16",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "0fe1621ad6e1ba00257c54bc",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-01 18:51:06",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "69fb07638a9c66f7cee4e512",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-01 19:04:40",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fe54ee4b80ff517323dfecd7",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-01 19:29:15",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "cfd7f3b9c68fcba51e0d02b5",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-01 19:42:10",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5435
+    }
+  },
+  {
+    "_id": "77617d80549fc34c0171f5a7",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 09:43:37",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "79c2d2e49ae1a991524f93ff",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 10:07:34",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "450f69eec2e79a985c238d8d",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-02 10:35:21",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fb7d3ba158c88c483ced4d1f",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 10:36:54",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5703
+    }
+  },
+  {
+    "_id": "88f3d7eaf83f52740cb4afe1",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-02 10:51:42",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "bb96f6022b115c3675f8e3a8",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-02 11:32:52",
+    "is_valid_entry": true,
+    "client_id": "146d3f31fc377a4c4a15544d",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "669d01ff1634725b53f30073",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-02 11:33:35",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c1d71f4af3025d161ecacae9",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 12:02:35",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "aec2bb19fbc398d82d6bc882",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-02 12:09:49",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.9821
+    }
+  },
+  {
+    "_id": "ebd33927586528e6afc5c20e",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 12:14:13",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "daaf7529deeff82a0dd70158",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 12:38:46",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.6908
+    }
+  },
+  {
+    "_id": "d756ba9cc64c96479ea7017c",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-02 13:24:32",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "531350e06f2537cea206527c",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-02 14:01:34",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "3240d7a14027ab7d143029a9",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-02 14:30:45",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.7594
+    }
+  },
+  {
+    "_id": "75366b9f320f72c09dde0188",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 14:32:46",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "929c93b333c08bf18167999f",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-02 14:58:23",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "0b9900340a4e255280051b10",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-02 15:03:46",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5995
+    }
+  },
+  {
+    "_id": "2e8ff5a8c47a3b7ed209383b",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-02 15:14:17",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b03b693479ab56d1b0d515ab",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 15:45:39",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "12fecc2b1acf42c5f3a02120",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-02 15:50:06",
+    "is_valid_entry": true,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "8b5a8683942130904368ae93",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 15:51:24",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "5c70ee97fca455670316d2d6",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 16:02:31",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "44709848929ecc924a11be44",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-02 16:29:34",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "a0c9da72368acd40b8f14e3c",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 16:29:41",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b91e3d6ebd1a8f4b88ffbd40",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 16:36:26",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "a137f8e467b13040cc39b925",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-02 16:52:00",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6e6b34b907ef2ba8b45a6ab3",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 16:54:15",
+    "is_valid_entry": true,
+    "client_id": "29d4beef3eabedcbbaa80dd4",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "f891b0c3dd3f487e52bdc661",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-02 17:00:20",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6be8c7562d36226c027e789c",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-02 18:24:42",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "81bd55d5b5a6571c4fa5c35e",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-02 18:32:39",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.7576
+    }
+  },
+  {
+    "_id": "7cb923f5f5edf382a3a6ef83",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-02 19:13:49",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8662
+    }
+  },
+  {
+    "_id": "6a18e5af1cce08e96b6a8061",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 19:18:52",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8115
+    }
+  },
+  {
+    "_id": "4795cd1d668d3c8bdab51d55",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-02 19:24:07",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "3e612d6605bf06186930b0c4",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-02 19:26:24",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "7603c36cf1394e3c0aee2557",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-02 19:26:50",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.9147
+    }
+  },
+  {
+    "_id": "b2cf952da7f333b3f7baf55e",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-02 19:49:56",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "82e2b02d8dbcde5aeb4aede6",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-03 09:41:13",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.9717
+    }
+  },
+  {
+    "_id": "a41247a268e8f3115295ea96",
+    "source_type": "turnstile",
+    "device_id": "D-106",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-03 10:45:08",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d2c65ee468d0a2a8c4e7f7dd",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-03 11:16:53",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "5275eb9414aeaf5ce63658c9",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-03 11:17:50",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "6a7d5d964ba172331ac3bf31",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-03 11:34:44",
+    "is_valid_entry": true,
+    "client_id": "d8f564135be6128e18c26797",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "da3c45ca43d78f2b769de1e3",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-03 11:52:09",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "823dd1075c8ac066cb2fafa3",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-03 12:39:31",
+    "is_valid_entry": true,
+    "client_id": "50c187fcce177b4e0837b8a3",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "b3061300c879d93272540ab7",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-03 12:54:14",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "21d63b0fb1ac040d6c1cc405",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-03 13:10:04",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "53ea4919db4862c2d5ff2a1f",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-03 13:31:07",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.8484
+    }
+  },
+  {
+    "_id": "a35fc9c1980495628972abbd",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-03 13:31:08",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "65a29cc8c55be95d06bfd9c4",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-03 13:46:40",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c143f426372f871a45ee432d",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-03 15:17:01",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "2c745800941c23fab11af726",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-03 16:03:09",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.8905
+    }
+  },
+  {
+    "_id": "57bcad3ad0a17fe85f642a53",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-03 16:17:45",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.6342
+    }
+  },
+  {
+    "_id": "ca9e4a62fae3114ba3b442bd",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-03 16:23:41",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "eb7607c9b08a4895d4ffa666",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-03 16:57:00",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c09c2ebe80da2ed7880bcb0e",
+    "source_type": "turnstile",
+    "device_id": "D-101",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-03 17:46:44",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "1b4ffd5fc768833927ef5357",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-03 17:58:07",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "994316bbd4d353a5de1f1619",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-03 18:40:08",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "cfa28fb84199322e3ba58126",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-03 19:23:07",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "03438b6400b3700f3c088990",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-03 19:27:07",
+    "is_valid_entry": true,
+    "client_id": "146d3f31fc377a4c4a15544d",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "c1c0c5e3527c8f50e45a87e8",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-04 09:02:15",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "2fb21e667ed17aabc9b7c9bc",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-04 09:05:03",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5182
+    }
+  },
+  {
+    "_id": "bda3c1623a78b64a1d8680cb",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-04 09:06:42",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.9471
+    }
+  },
+  {
+    "_id": "6180b78a06783c341b41a61e",
+    "source_type": "camera",
+    "device_id": "D-107",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-04 09:30:54",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.7112
+    }
+  },
+  {
+    "_id": "c27288e6ff39a117f83b1806",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-04 09:32:38",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "fcdfe961e45e2ad08eefa5dd",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-04 10:25:42",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "0706fec248fa4e981723ecdb",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-04 10:28:58",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "f6a9e3e3b62bccb149560c36",
+    "source_type": "turnstile",
+    "device_id": "D-103",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-04 10:35:43",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "4b1f0d7b0977c513752a7d25",
+    "source_type": "camera",
+    "device_id": "D-104",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-04 10:48:56",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.5316
+    }
+  },
+  {
+    "_id": "0445c1a812af97e4c536c66e",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-04 11:23:11",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "d453f867b97e6224891f6912",
+    "source_type": "turnstile",
+    "device_id": "D-105",
+    "point_id": "1a3d1fa7bc8960a923b8c1e9",
+    "scanned_at": "2026-12-04 11:26:36",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "5a57553995560a2d3713b466",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-04 11:33:39",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "11ab3d11e4eb8000ef40d162",
+    "source_type": "turnstile",
+    "device_id": "D-102",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-04 11:36:47",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "257f7595cdfb4db9c5e78b23",
+    "source_type": "camera",
+    "device_id": "D-109",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-04 11:37:05",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 0.6973
+    }
+  },
+  {
+    "_id": "7463835eeafb9f20783c91eb",
+    "source_type": "turnstile",
+    "device_id": "D-110",
+    "point_id": "b74d0fb132e706298fadc1a6",
+    "scanned_at": "2026-12-04 11:56:59",
+    "is_valid_entry": true,
+    "client_id": "d453dd324b0dbb418d5288f1",
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "63f4c69d0534a1018ddce719",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-04 12:31:17",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "child",
+      "is_a_child": true,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "ae49c0799bd0d4c79e45455e",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-04 12:36:09",
+    "is_valid_entry": true,
+    "client_id": "146d3f31fc377a4c4a15544d",
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "5f31273d1519830c40198303",
+    "source_type": "turnstile",
+    "device_id": "D-108",
+    "point_id": "07a0ca6e0822e8f36c031199",
+    "scanned_at": "2026-12-04 12:36:27",
+    "is_valid_entry": true,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "family",
+      "is_a_child": false,
+      "confidence_score": 1.0
+    }
+  },
+  {
+    "_id": "06d3db93ee33688d597e6845",
+    "source_type": "camera",
+    "device_id": "D-100",
+    "point_id": "06671ad11c80317fa3b1799d",
+    "scanned_at": "2026-12-04 12:36:31",
+    "is_valid_entry": false,
+    "client_id": null,
+    "metrics": {
+      "ticket_type": "adult",
+      "is_a_child": false,
+      "confidence_score": 0.611
+    }
+  }
+]

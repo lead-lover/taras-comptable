@@ -34,7 +34,11 @@ services:
     volumes:
       - ./${PYTHON_FILE}:/app/${PYTHON_FILE}
       - ../public:/public
+      - pip-cache:/root/.cache/pip
     depends_on:
       mongo:
         condition: service_healthy
-    entrypoint: ["python", "${PYTHON_FILE}"]
+    entrypoint: ["sh", "-c", "pip install -q faker && exec python ${PYTHON_FILE}"]
+
+volumes:
+  pip-cache:

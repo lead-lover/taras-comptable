@@ -1,0 +1,1360 @@
+[
+  {
+    "_id": "64f2502ec94f6ed34a2f3876",
+    "report_date": "2026-11-21 20:30:00",
+    "is_validated": true,
+    "generated_by": "Virginie de Faivre",
+    "global_revenue": 759.14,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 213.43,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 71.35,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 3
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 474.36,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 3
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "1521ad35560f1e2d21d72432",
+    "report_date": "2026-11-22 20:30:00",
+    "is_validated": true,
+    "generated_by": "Bertrand Brunet",
+    "global_revenue": 3015.84,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 1675.78,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 4
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 1293.02,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 4
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 5
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 3
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 47.04,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "0c9fa6e6beccf7609249ee3a",
+    "report_date": "2026-11-23 20:30:00",
+    "is_validated": true,
+    "generated_by": "Zacharie Briand",
+    "global_revenue": 1657.86,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 1021.89,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 2,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 5
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 635.97,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 3
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "15c7bc834336ffe5663166a7",
+    "report_date": "2026-11-24 20:30:00",
+    "is_validated": true,
+    "generated_by": "Bertrand Brunet",
+    "global_revenue": 1799.03,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 1204.4,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 5
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 156.83,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 331.96,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 105.84,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 4
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "c61967736f3acf3380777ac5",
+    "report_date": "2026-11-25 20:30:00",
+    "is_validated": true,
+    "generated_by": "Zacharie Briand",
+    "global_revenue": 1928.66,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 552.78,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 668.16,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 457.99,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 6
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 249.73,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 6
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "2286e3f8c31496ea2160446e",
+    "report_date": "2026-11-26 20:30:00",
+    "is_validated": true,
+    "generated_by": "Bertrand Brunet",
+    "global_revenue": 564.63,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 162.11,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 3
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 319.8,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 4
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 5
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 82.72,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 5
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "7ce4770e32b73d808f2e08d3",
+    "report_date": "2026-11-27 20:30:00",
+    "is_validated": true,
+    "generated_by": "Bertrand Brunet",
+    "global_revenue": 2195.42,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 1515.5,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 3
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 501.54,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 178.38,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "323390539242ba54a6f9c0e1",
+    "report_date": "2026-11-28 20:30:00",
+    "is_validated": true,
+    "generated_by": "Zacharie Briand",
+    "global_revenue": 583.56,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 560.04,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 23.52,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "bc54b8c1ff408dcc9db1f7f9",
+    "report_date": "2026-11-29 20:30:00",
+    "is_validated": true,
+    "generated_by": "Zacharie Briand",
+    "global_revenue": 1398.56,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 529.51,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 762.42,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 106.63,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "1257429e3e085cb73f09f7a6",
+    "report_date": "2026-11-30 20:30:00",
+    "is_validated": true,
+    "generated_by": "Bertrand Brunet",
+    "global_revenue": 1852.65,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 1529.99,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 133.31,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 58.8,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 130.55,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 4
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "52cb1ae06e18c9b3c6da85f1",
+    "report_date": "2026-12-01 20:30:00",
+    "is_validated": true,
+    "generated_by": "Zacharie Briand",
+    "global_revenue": 1102.2,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 462.99,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 5
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 580.41,
+        "traffic_breakdown": {
+          "camera_child_count": 2,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 4
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 58.8,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "16efacdf9375ee61ec94503e",
+    "report_date": "2026-12-02 20:30:00",
+    "is_validated": true,
+    "generated_by": "Virginie de Faivre",
+    "global_revenue": 1558.54,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 1127.2,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 4
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 4
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 431.34,
+        "traffic_breakdown": {
+          "camera_child_count": 2,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 4
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 4
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "6c6d282b69e08370abf7a5d0",
+    "report_date": "2026-12-03 20:30:00",
+    "is_validated": false,
+    "generated_by": "Bertrand Brunet",
+    "global_revenue": 2181.18,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 608.99,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 3
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 244.46,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 1327.73,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 5
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "_id": "521be8c230c3ef8a592ab43d",
+    "report_date": "2026-12-04 14:02:02",
+    "is_validated": false,
+    "generated_by": "Bertrand Brunet",
+    "global_revenue": 1542.17,
+    "departments": [
+      {
+        "point_id": "06671ad11c80317fa3b1799d",
+        "department_name": "Saint Nicole-la-Forêt",
+        "revenue": 1316.75,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 2
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 1
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "1a3d1fa7bc8960a923b8c1e9",
+        "department_name": "Saint Jeannenec",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 0
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "07a0ca6e0822e8f36c031199",
+        "department_name": "Rey",
+        "revenue": 225.42,
+        "traffic_breakdown": {
+          "camera_child_count": 1,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 1
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      },
+      {
+        "point_id": "b74d0fb132e706298fadc1a6",
+        "department_name": "Philippenec",
+        "revenue": 0.0,
+        "traffic_breakdown": {
+          "camera_child_count": 0,
+          "turnstile_stats": [
+            {
+              "ticket_type": "adult",
+              "entries_count": 0
+            },
+            {
+              "ticket_type": "child",
+              "entries_count": 3
+            },
+            {
+              "ticket_type": "family",
+              "entries_count": 2
+            }
+          ]
+        }
+      }
+    ]
+  }
+]
