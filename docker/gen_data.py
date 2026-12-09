@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 import json
+import os
 import random
 from collections import defaultdict
 from datetime import date, datetime, time, timedelta
 from typing import Any, Dict, List
 
+from bson import ObjectId
 from faker import Faker
+from pymongo import MongoClient
 
 
 SEED = 42
@@ -344,18 +347,31 @@ apply_sales_to_clients(clients, sales)
 events = generate_access_events(points, devices, clients)
 reports = generate_daily_comptable_reports(points, sales, events)
 
-outputs = {
-    "points.json": points,
-    "catalog_items.json": catalog,
-    "sales.json": sales,
-    "access_events.json": events,
-    "daily_comptable_reports.json": reports,
-    "clients.json": clients,
+def to_bson(value, key=""):
+    if isinstance(value, dict):
+        return {k: to_bson(v, k) for k, v in value.items()}
+    if isinstance(value, list):
+        return [to_bson(v, key) for v in value]
+    if key == "_id":
+        return ObjectId(value)
+    if key == "birth_date":
+        return datetime.strptime(value, "%Y-%m-%d")
+    if key.endswith("_at") or key == "report_date":
+        return datetime.strptime(value, DATE_FMT)
+    return value
+
+
+collections = {
+    "Points": points,
+    "Catalog_items": catalog,
+    "Sales": sales,
+    "AccessEvent": events,
+    "DailyComptableReports": reports,
+    "Clients": clients,
 }
-for path, data in outputs.items():
-    with open("/public/" + path, "w", encoding="utf-8") as f:
-        json.dump(data, f, indent=2, ensure_ascii=False)
+db = MongoClient(os.environ["MONGO_URI"])["TarasComptableDB"]
+for name, data in collections.items():
+    db.drop_collection(name)
+    db[name].insert_many([to_bson(d) for d in data])
 
-print("Generated:", ", ".join(f"{p} ({len(d)})" for p, d in outputs.items()))
-
-
+print("Seeded:", ", ".join(f"{n} ({len(d)})" for n, d in collections.items()))
