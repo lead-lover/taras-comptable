@@ -12,12 +12,4 @@ class TaxDetails{
     public function getAppliedRates() : array{
         return $this->appliedRates;
     }
-    public function taxToEntity($doc){
-        $appliedRates = [];
-        foreach($doc['applied_rates'] as $rate){
-            $appliedRate = new AppliedRate();
-
-        }
-        return new TaxDetails($doc['is_tax_exempt'], $appliedRates);
-    }
 }

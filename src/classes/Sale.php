@@ -22,7 +22,7 @@ class Sale{
     public function getAllItems() : array{
         return $this->items;
     }
-    public function getTotalAmountCents() : string {
+    public function getTotalAmountCents() : int {
         return $this->total_amount_cents;
     }
     public function getReceiptNumber() : string{

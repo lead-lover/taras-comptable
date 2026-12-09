@@ -45,11 +45,11 @@ class ReceiptDAO
             $new_sale = $this->toDocument($receipt);
             try {
                 $result = $this->collection->replaceOne(['_id' => new ObjectId($receipt->getId())],
-                    [$new_sale]);
+                    $new_sale);
             } catch (MongoException $e) {
                 return false;
             }
-            if ($result->getMatchedCount() == 0 || $result->getModifiedCount() == 1) {
+            if ($result->getMatchedCount() == 0) {
                 return false;
             }
             return true;
@@ -69,7 +69,7 @@ class ReceiptDAO
 
     public function findByReceiptNumber(string $number): ?Sale
     {
-        return $this->findOneBy(['receiptNumber' => $number]);
+        return $this->findOneBy(['receipt_number' => $number]);
     }
 
     public function findByPoint(string $pointId): array

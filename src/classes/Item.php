@@ -18,10 +18,10 @@ class Item{
     public function getLabel() : string {
         return $this->label;
     }
-    public function getQuantity(): float {
+    public function getQuantity(): int {
         return $this->quantity;
     }
-    public function getUnitPriceCents() : float {
+    public function getUnitPriceCents() : int {
         return $this->unitPriceCents;
     }
     public function getTaxDetails() : TaxDetails{

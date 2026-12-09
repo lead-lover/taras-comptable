@@ -14,7 +14,8 @@ class DailyReportsDAO{
         return $this->findOneBy(['_id' => new ObjectId($id)]);
     }
     public function findByDate(string $date) : ?DailyReport{
-        return $this->findOneBy(['report_date' => new UTCDateTime(new DateTimeImmutable($date))]);
+        $day = (new DateTimeImmutable($date))->setTime(0, 0);
+        return $this->findOneBy(['report_date' => ['$gte' => new UTCDateTime($day), '$lt' => new UTCDateTime($day->modify('+1 day'))]]);
     }
     public function findAll(): array{
         $reports= [];
@@ -31,7 +32,7 @@ class DailyReportsDAO{
         }catch(MongoException $e){
             return false;
         }
-        if($result->getMatchedCount()!=1  && $result->getModifiedCount()!=1){
+        if($result->getMatchedCount()!=1){
             return false;
         }
         return true;

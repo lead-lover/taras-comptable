@@ -1,9 +1,9 @@
 <?php
 class Department {
     private string $name;
-    private int $revenue;
+    private float $revenue;
     private TrafficBreakdown $trafficBreakdown;
-    public function __construct(string $name, int $revenue, TrafficBreakdown $trafficBreakdown) {
+    public function __construct(string $name, float $revenue, TrafficBreakdown $trafficBreakdown) {
         $this->name = $name;
         $this->revenue = $revenue;
         $this->trafficBreakdown = $trafficBreakdown;
@@ -11,7 +11,7 @@ class Department {
     public function getName(): string {
         return $this->name;
     }
-    public function getRevenue(): int {
+    public function getRevenue(): float {
         return $this->revenue;
     }
     public function getTrafficBreakdown(): TrafficBreakdown{
