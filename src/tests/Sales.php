@@ -21,7 +21,7 @@ $shopLyon = new Point('P-1', 'Boutique Lyon 1');
 $shopWeb  = new Point('P-2', 'Boutique online 1');
 
 $sale1 = new Sale(
-null, //id will be created by insert()
+null,
 'R-2026-11-24-132145',
 false,
 new DateTimeImmutable('2025-11-15 10:30:00'),
@@ -74,3 +74,31 @@ echo "=======THIRD TEST=======";
 $result_third_insert = $saleDAO->insert($sale3);
 var_dump($result_third_insert);
 var_dump($saleDAO->findById($result_third_insert));
+echo "=======FIND ALL TEST=======";
+var_dump(count($saleDAO->findAll()));
+echo "=======FIND BY RECEIPT NUMBER TEST=======";
+var_dump($saleDAO->findByReceiptNumber('R-2026-11-24-132145'));
+echo "=======FIND BY POINT TEST=======";
+var_dump(count($saleDAO->findByPoint('P-1')));
+echo "=======FIND ONLINE TEST=======";
+var_dump(count($saleDAO->findOnline(true)));
+var_dump(count($saleDAO->findOnline(false)));
+echo "=======FIND BETWEEN DATES TEST=======";
+var_dump(count($saleDAO->findBetweenDates(new DateTimeImmutable('2025-11-01'), new DateTimeImmutable('2025-11-30'))));
+echo "=======UPDATE TEST=======";
+$sale1_updated = new Sale(
+$result_first_insert,
+'R-2026-11-24-132145',
+true,
+new DateTimeImmutable('2025-11-15 10:30:00'),
+2150,
+$sale1->getAllItems(),
+$shopWeb
+);
+var_dump($saleDAO->update($sale1_updated));
+var_dump($saleDAO->findById($result_first_insert));
+echo "=======DELETE TEST=======";
+var_dump($saleDAO->delete($result_first_insert));
+var_dump($saleDAO->delete($result_second_insert));
+var_dump($saleDAO->delete($result_third_insert));
+var_dump($saleDAO->findById($result_first_insert));
