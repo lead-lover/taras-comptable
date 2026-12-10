@@ -210,8 +210,8 @@ def generate_access_events(points, devices, clients) -> List[Dict[str, Any]]:
         source = random.choices(["turnstile", "camera"], weights=[3, 1])[0]
         if source == "turnstile":
             ticket = random.choices(TICKET_TYPES, weights=[5, 3, 2])[0]
-            is_child = ticket == "child"
-            confidence = 1.0
+            is_child = None
+            confidence = None
             is_valid = random.random() < 0.95
             client = random.choice(clients) if random.random() < 0.3 else None
             if client:
@@ -221,8 +221,8 @@ def generate_access_events(points, devices, clients) -> List[Dict[str, Any]]:
         else:
             client = None
             confidence = round(random.uniform(0.5, 1.0), 4)
-            is_child = random.random() < 0.35
-            ticket = "child" if is_child else "adult"
+            is_child = round(random.uniform(0.1, 1.0), 4)
+            ticket = None
             is_valid = confidence >= 0.7
         result.append({
             "_id": generate_object_id(),
