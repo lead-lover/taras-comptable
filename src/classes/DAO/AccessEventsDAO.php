@@ -54,7 +54,7 @@ class AccessEventsDAO {
         );
     }
     private function metricsToEntity($doc){
-        return new Metrics($doc['ticket_type'], $doc['is_a_child'], $doc['confidence_score']);
+        return new Metrics($doc['ticket_type'] ?? null, $doc['is_a_child'] ?? null, $doc['confidence_score'] ?? null);
     }
     private function toDocument(AccessEvent $entity){
         return [

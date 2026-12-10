@@ -17,7 +17,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $_POST['point_id'],
             new DateTimeImmutable($_POST['scanned_at']),
             isset($_POST['is_valid_entry']),
-            new Metrics($_POST['ticket_type'], isset($_POST['is_a_child']), (float)$_POST['confidence_score'])
+            new Metrics(
+                $_POST['ticket_type'] ?: null,
+                $_POST['is_a_child'] === '' ? null : (bool)$_POST['is_a_child'],
+                $_POST['confidence_score'] === '' ? null : (float)$_POST['confidence_score']
+            )
         );
         $event->getId() ? $dao->update($event) : $dao->create($event);
     }
@@ -61,6 +65,7 @@ require __DIR__ . '/../src/header.php';
     <div class="col-md-4">
         <label class="form-label">Ticket type</label>
         <select class="form-select" name="ticket_type">
+            <option value="">-</option>
             <?php foreach (['adult', 'child', 'family'] as $ticket): ?>
                 <option <?= $edit?->getMetrics()->getTicketType() === $ticket ? 'selected' : '' ?>><?= $ticket ?></option>
             <?php endforeach ?>
@@ -68,17 +73,19 @@ require __DIR__ . '/../src/header.php';
     </div>
     <div class="col-md-4">
         <label class="form-label">Confidence score</label>
-        <input class="form-control" type="number" step="0.0001" min="0" max="1" name="confidence_score" value="<?= $edit ? $edit->getMetrics()->getConfidenceScore() : 1 ?>" required>
+        <input class="form-control" type="number" step="0.0001" min="0" max="1" name="confidence_score" value="<?= $edit?->getMetrics()->getConfidenceScore() ?>">
     </div>
-    <div class="col-12">
-        <div class="form-check form-check-inline">
-            <input class="form-check-input" type="checkbox" name="is_valid_entry" id="is_valid_entry" <?= !$edit || $edit->isValidEntry() ? 'checked' : '' ?>>
-            <label class="form-check-label" for="is_valid_entry">Valid entry</label>
-        </div>
-        <div class="form-check form-check-inline">
-            <input class="form-check-input" type="checkbox" name="is_a_child" id="is_a_child" <?= $edit?->getMetrics()->getIsChild() ? 'checked' : '' ?>>
-            <label class="form-check-label" for="is_a_child">Child</label>
-        </div>
+    <div class="col-md-4">
+        <label class="form-label">Child</label>
+        <select class="form-select" name="is_a_child">
+            <option value="">-</option>
+            <option value="1" <?= $edit?->getMetrics()->getIsChild() === true ? 'selected' : '' ?>>Yes</option>
+            <option value="0" <?= $edit?->getMetrics()->getIsChild() === false ? 'selected' : '' ?>>No</option>
+        </select>
+    </div>
+    <div class="col-12 form-check ms-1">
+        <input class="form-check-input" type="checkbox" name="is_valid_entry" id="is_valid_entry" <?= !$edit || $edit->isValidEntry() ? 'checked' : '' ?>>
+        <label class="form-check-label" for="is_valid_entry">Valid entry</label>
     </div>
     <div class="col-12">
         <button class="btn btn-primary"><?= $edit ? 'Update' : 'Add' ?></button>
@@ -97,9 +104,9 @@ require __DIR__ . '/../src/header.php';
             <td><?= e($ev->getSourceType()) ?></td>
             <td><?= e($ev->getDeviceId()) ?></td>
             <td><?= e($points[$ev->getPointId()] ?? $ev->getPointId()) ?></td>
-            <td><?= e($ev->getMetrics()->getTicketType()) ?></td>
-            <td><?= $ev->getMetrics()->getIsChild() ? 'Yes' : 'No' ?></td>
-            <td><?= $ev->getMetrics()->getConfidenceScore() ?></td>
+            <td><?= e($ev->getMetrics()->getTicketType() ?? '-') ?></td>
+            <td><?= match ($ev->getMetrics()->getIsChild()) { true => 'Yes', false => 'No', null => '-' } ?></td>
+            <td><?= $ev->getMetrics()->getConfidenceScore() ?? '-' ?></td>
             <td><?= $ev->isValidEntry() ? 'Yes' : 'No' ?></td>
             <td class="text-end text-nowrap">
                 <a class="btn btn-sm btn-outline-secondary" href="?id=<?= $ev->getId() ?>">Edit</a>
