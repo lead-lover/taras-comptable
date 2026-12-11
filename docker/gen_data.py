@@ -205,7 +205,7 @@ def generate_access_events(points, devices) -> List[Dict[str, Any]]:
             is_valid = random.random() < 0.95
         else:
             confidence = round(random.uniform(0.5, 1.0), 4)
-            is_child = round(random.uniform(0.1, 1.0), 4)
+            is_child = random.choice([True, False])
             ticket = None
             is_valid = confidence >= 0.7
         result.append({
