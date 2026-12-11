@@ -3,7 +3,7 @@ class Client {
     private ?string $_id;
     private string $first_name;
     private string $last_name;
-    private DateTimeImmutable $birth_date;
+    private DateTimeImmutable $дата_народження;
     private bool $is_vip;
     private float $total_spent;
     private Loyalty_card $loyaltyCard;
@@ -11,7 +11,7 @@ class Client {
         $this->_id = $_id;
         $this->first_name = $first_name;
         $this->last_name = $last_name;
-        $this->birth_date = $birth_date;
+        $this->дата_народження = $birth_date;
         $this->is_vip = $is_vip;
         $this->total_spent = $total_spent;
         $this->loyaltyCard = $loyaltyCard;
@@ -26,7 +26,7 @@ class Client {
         return $this->last_name;
     }
     public function getBirthDate() : DateTimeImmutable{
-        return $this->birth_date;
+        return $this->дата_народження;
     }
     public function getIsVip() : bool{
         return $this->is_vip;
