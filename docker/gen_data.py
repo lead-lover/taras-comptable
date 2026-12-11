@@ -114,8 +114,7 @@ def assign_devices(points: List[Dict[str, Any]]) -> Dict[str, Dict[str, List[str
     return devices
 
 
-def generate_catalog_items(points) -> List[Dict[str, Any]]:
-    active_ids = [p["_id"] for p in points if p["is_active"]]
+def generate_catalog_items() -> List[Dict[str, Any]]:
     names = random.sample(PRODUCT_NAMES, N_CATALOG_ITEMS)
     result = []
     for i, name in enumerate(names):
@@ -123,7 +122,6 @@ def generate_catalog_items(points) -> List[Dict[str, Any]]:
             "_id": generate_object_id(),
             "title": name,
             "is_available": True if i == 0 else random.random() < 0.8,
-            "point_ids": random.sample(active_ids, random.randint(1, len(active_ids))),
             "updated_at": fmt(random_datetime_between(
                 NOW - timedelta(days=60), NOW - timedelta(days=DAYS_WINDOW))),
             "tags": random.sample(PRODUCT_TAGS, random.randint(2, 5)),
@@ -132,9 +130,6 @@ def generate_catalog_items(points) -> List[Dict[str, Any]]:
                 "discount_rate": random.choice([0, 0, 0, 5, 10]),
             },
         })
-    for pid in active_ids:
-        if not any(pid in c["point_ids"] and c["is_available"] for c in result):
-            result[0]["point_ids"].append(pid)
     return result
 
 
@@ -157,17 +152,13 @@ def unit_price_cents(item: Dict[str, Any]) -> int:
     return round(p["base_price"] * (1 - p["discount_rate"] / 100) * 100)
 
 
-def generate_sales(points, catalog, item_tax, clients) -> List[Dict[str, Any]]:
+def generate_sales(points, catalog, item_tax) -> List[Dict[str, Any]]:
     active_points = [p for p in points if p["is_active"]]
+    sellable = [c for c in catalog if c["is_available"]]
 
     drafts = []
     for _ in range(N_SALES):
-        client = random.choice(clients) if random.random() < 0.6 else None
-        if client and random.random() < 0.8:
-            point = next(p for p in active_points if p["_id"] == client["home_point_id"])
-        else:
-            point = random.choice(active_points)
-        sellable = [c for c in catalog if c["is_available"] and point["_id"] in c["point_ids"]]
+        point = random.choice(active_points)
         created = random_opening_time(random_window_day())
         lines = []
         total = 0
@@ -184,11 +175,11 @@ def generate_sales(points, catalog, item_tax, clients) -> List[Dict[str, Any]]:
                 "unit_price_cents": price,
                 "tax_details": json.loads(json.dumps(tax)),
             })
-        drafts.append((created, point, client, lines, total))
+        drafts.append((created, point, lines, total))
 
     drafts.sort(key=lambda d: d[0])
     result = []
-    for seq, (created, point, client, lines, total) in enumerate(drafts, start=1):
+    for seq, (created, point, lines, total) in enumerate(drafts, start=1):
         result.append({
             "_id": generate_object_id(),
             "receipt_number": f"R-{created:%Y%m%d}-{seq:06d}",
@@ -196,13 +187,12 @@ def generate_sales(points, catalog, item_tax, clients) -> List[Dict[str, Any]]:
             "created_at": fmt(created),
             "total_amount_cents": total,
             "point": {"point_id": point["_id"], "name": point["name"]},
-            "client_id": client["_id"] if client else None,
             "items": lines,
         })
     return result
 
 
-def generate_access_events(points, devices, clients) -> List[Dict[str, Any]]:
+def generate_access_events(points, devices) -> List[Dict[str, Any]]:
     active_points = [p for p in points if p["is_active"]]
     result = []
     for _ in range(N_ACCESS_EVENTS):
@@ -213,13 +203,7 @@ def generate_access_events(points, devices, clients) -> List[Dict[str, Any]]:
             is_child = None
             confidence = None
             is_valid = random.random() < 0.95
-            client = random.choice(clients) if random.random() < 0.3 else None
-            if client:
-                point = next(p for p in active_points if p["_id"] == client["home_point_id"])
-                ticket = random.choice(["adult", "family"])
-                is_child = False
         else:
-            client = None
             confidence = round(random.uniform(0.5, 1.0), 4)
             is_child = round(random.uniform(0.1, 1.0), 4)
             ticket = None
@@ -231,7 +215,6 @@ def generate_access_events(points, devices, clients) -> List[Dict[str, Any]]:
             "point_id": point["_id"],
             "scanned_at": fmt(random_opening_time(random_window_day())),
             "is_valid_entry": is_valid,
-            "client_id": client["_id"] if client else None,
             "metrics": {
                 "ticket_type": ticket,
                 "is_a_child": is_child,
@@ -296,11 +279,11 @@ def generate_clients(points) -> List[Dict[str, Any]]:
     active_ids = [p["_id"] for p in points if p["is_active"]]
     result = []
     for _ in range(N_CLIENTS):
-        home = random.choice(active_ids)
+        total_spent = round(random.uniform(50, 1500), 2)
         rewards = [
             {
                 "reward_name": random.choice(REWARDS),
-                "point_id": random.choice([home, random.choice(active_ids)]),
+                "point_id": random.choice(active_ids),
                 "claimed_at": fmt(random_datetime_between(
                     NOW - timedelta(days=180), NOW)),
             }
@@ -312,39 +295,24 @@ def generate_clients(points) -> List[Dict[str, Any]]:
             "first_name": fake.first_name(),
             "last_name": fake.last_name(),
             "birth_date": fake.date_of_birth(minimum_age=18, maximum_age=80).isoformat(),
-            "home_point_id": home,
-            "is_vip": False,
-            "total_spent": round(random.uniform(50, 1500), 2),
+            "is_vip": total_spent >= 1000,
+            "total_spent": total_spent,
             "loyalty_card": {
                 "card_number": fake.numerify(text="LC-####-####-####"),
-                "points_balance": 0,
+                "points_balance": random.randint(0, int(total_spent // 10)),
                 "recent_rewards": rewards,
             },
-            "last_sale_id": None,
         })
     return result
-
-
-def apply_sales_to_clients(clients, sales) -> None:
-    by_id = {c["_id"]: c for c in clients}
-    for s in sales:
-        c = by_id.get(s["client_id"])
-        if c:
-            c["total_spent"] = round(c["total_spent"] + s["total_amount_cents"] / 100, 2)
-            c["last_sale_id"] = s["_id"]
-    for c in clients:
-        c["is_vip"] = c["total_spent"] >= 1000
-        c["loyalty_card"]["points_balance"] = random.randint(0, int(c["total_spent"] // 10))
 
 
 points = generate_points()
 devices = assign_devices(points)
 clients = generate_clients(points)
-catalog = generate_catalog_items(points)
+catalog = generate_catalog_items()
 item_tax = build_item_tax(catalog)
-sales = generate_sales(points, catalog, item_tax, clients)
-apply_sales_to_clients(clients, sales)
-events = generate_access_events(points, devices, clients)
+sales = generate_sales(points, catalog, item_tax)
+events = generate_access_events(points, devices)
 reports = generate_daily_comptable_reports(points, sales, events)
 
 def to_bson(value, key=""):
