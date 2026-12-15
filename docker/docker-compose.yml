@@ -1,0 +1,45 @@
+services:
+  php:
+    build: .
+    container_name: taras-php
+    ports:
+      - "8080:80"
+    volumes:
+      - ..:/var/www/html
+    environment:
+      MONGO_URI: mongodb://root:root@mongo:27017
+    command: sh -c "composer install && apache2-foreground"
+    depends_on:
+      mongo:
+        condition: service_healthy
+      python:
+        condition: service_completed_successfully
+
+  mongo:
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: root
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  python:
+    image: python:latest
+    working_dir: /app
+    volumes:
+      - ./${PYTHON_FILE}:/app/${PYTHON_FILE}
+      - pip-cache:/root/.cache/pip
+    environment:
+      MONGO_URI: mongodb://root:root@mongo:27017
+    depends_on:
+      mongo:
+        condition: service_healthy
+    entrypoint: ["sh", "-c", "pip install -q faker pymongo && exec python ${PYTHON_FILE}"]
+
+volumes:
+  pip-cache:
